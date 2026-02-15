@@ -1,0 +1,177 @@
+@import url('https://fonts.googleapis.com/css2?family=Oswald:wght@200..700&display=swap');
+
+@font-face {
+    font-family: "Minecraft";
+    src: url("../fonts/Minecraft.ttf") format("truetype");
+}
+
+@font-face {
+    font-family: "Galactic";
+    src: url("../fonts/MinecraftGalactic.ttf") format("truetype");
+}
+
+body {
+    background-color: rgb(10, 10, 15);
+    font-family: "Oswald", sans-serif;
+}
+
+.revelaciones {
+    align-items: center;
+    text-align: center;
+}
+
+.revelaciones button {
+    border: none;
+    padding: 15px 20px;
+    margin: 1%;
+    margin-top: 2%;
+    cursor: pointer;
+    font-size: 16px;
+    border-radius: 5px;
+}
+
+.minecraft-button {
+    background-image: url("../img/grass_texture.png");
+    background-size: contain;
+    color: white;
+    text-shadow: 2px 2px 1px black;
+}
+
+.book {
+    font-family: "Galactic", sans-serif;
+    font-style: normal;
+    color: #000000;
+    background-color: rgb(70, 40, 15);
+    display: flex;
+    padding: 0.5%;
+    margin: 2% auto;
+    width: 55%;
+    height: 700px;
+}
+
+.hoja {
+    flex: 1;
+    display: flex;
+    text-align: justify;
+    flex-direction: column;
+    padding: 5%;
+    border: rgba(1, 1, 1, 50) solid 1px;
+    background-image: url("../img/paper_texture.jpg");
+    background-position: center;
+    background-size: cover;
+    font-size: 145%;
+}
+
+.contenido {
+    flex: 3;
+}
+
+.button {
+    flex: 1;
+}
+
+.buttons a {
+    color: rgb(5, 5, 5);
+    text-decoration: none;
+}
+
+.buttons-1 {
+    text-align: left;
+}
+
+.buttons-2 {
+    text-align: right;
+}
+
+.buttons-1 .buttons-2 {
+    margin-top: auto;
+    display: flex;
+    justify-content: center;
+}
+
+.hoja2 {
+    text-align: center;
+}
+
+.pages {
+    height: 5%;
+    text-align: right;
+}
+
+.heart {
+    width: 70%;
+    display: block;
+    margin: 0 auto;
+    transform-origin: center;
+    animation: latido 1.5s infinite ease-in-out;
+}
+
+.galactic {
+    font-family: "Galactic", sans-serif;
+    opacity: 1;
+    transition: opacity 0.25s ease;
+}
+
+.minecraft {
+    font-family: "Minecraft", sans-serif;
+    opacity: 1;
+    transition: opacity 0.25s ease;
+}
+
+.normal {
+    font-family: "Oswald", sans-serif;
+    opacity: 1;
+    transition: opacity 0.25s ease;
+}
+
+.fade-out {
+    opacity: 0;
+}
+
+@keyframes latido {
+    0% {
+        transform: scale(1);
+    }
+
+    10% {
+        transform: scale(1.1);
+    }
+
+    20% {
+        transform: scale(1);
+    }
+
+    30% {
+        transform: scale(1.1);
+    }
+
+    40% {
+        transform: scale(1);
+    }
+
+    100% {
+        transform: scale(1);
+    }
+}
+
+@media (max-width: 760px) {
+    .book {
+        display: flex;
+        margin: 2% auto;
+        width: auto;
+        height: auto;
+    }
+
+    .hoja {
+        flex: 1;
+        display: flex;
+        text-align: justify;
+        flex-direction: column;
+        padding: 5%;
+        border: rgba(1, 1, 1, 50) solid 1px;
+        background-image: url("../img/paper_texture.jpg");
+        background-position: center;
+        background-size: cover;
+        font-size: 60%;
+    }
+}
